@@ -23,7 +23,7 @@
 | **[Glowzelle](https://github.com/ibrahem-kezzo/Multi-salon-appointment-booking-system)** | End-to-end multi-salon booking platform, geospatial search, queues & loyalty system | `Laravel 12` · `Livewire` · `MySQL` |
 | **[Laravel Multi-Author Blog CMS](https://github.com/ibrahem-kezzo/laravel-blog-cms)** | Editorial workflows, Repository–Service layers, granular RBAC & query caching | `Laravel 12` · `Spatie` · `Tailwind` |
 | **[Multi-Vendor E-Commerce](https://github.com/ibrahem-kezzo/multi-vendor-store)** | Independent vendor storefronts, OAuth & Stripe Connect commission splitting | `Laravel` · `MySQL` · `Stripe` |
-| **[Multilingual News Platform](https://github.com/ibrahem-kezzo/Blog-NewProject)** | Localized AR/EN/FR CMS with Sanctum-protected REST APIs & policy-based access | `Laravel 10` · `Sanctum` · `MySQL` |
+| **[Multilingual News Platform](https://github.com/ibrahem-kezzo/news-multi-languages.git)** | Localized AR/EN/FR CMS with Sanctum-protected REST APIs & policy-based access | `Laravel 10` · `Sanctum` · `MySQL` |
 
 ---
 
